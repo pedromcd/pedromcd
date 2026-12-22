@@ -1,57 +1,70 @@
-[English](README.md) | **Português**
+<div align="center">
 
-# Oi, eu sou o Pedro 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:a78bfa&height=210&section=header&text=Pedro%20Domingues&fontSize=30&fontColor=fff&animation=fadeIn&fontAlignY=30&desc=Desenvolvedor%20Full%20Stack&descAlignY=50" width="100%"/>
 
-**Desenvolvedor full stack com foco em back-end Python e IA aplicada** · Brasil 🇧🇷 · Inglês fluente
+<br/>
 
-Desenvolvo aplicações web de ponta a ponta (APIs, bancos de dados, front-end e deploy) e integro LLMs em produtos reais: RAG, saídas estruturadas, fallback entre provedores e fluxos de automação. Hoje sou **estagiário de desenvolvimento full stack, remoto, na Voushify**, uma empresa americana, e me formo em Ciência da Computação em **dezembro de 2026**.
+Bauru, SP · Bacharel em Ciência da Computação · Buscando oportunidades júnior em desenvolvimento e IA
 
-🎯 **Aberto a vagas júnior de full stack, back-end e IA/automação**, remotas (Brasil ou exterior).
+<br/><br/>
 
----
+<a href="https://github.com/pedromcd">
+  <img src="https://github-readme-stats.vercel.app/api?hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=ayu-mirage&locale=pt-br&hide_border=true&username=pedromcd" height="150" alt="stats graph"/>
+</a>
+<a href="https://github.com/pedromcd">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?locale=pt-br&hide_title=true&layout=donut&card_width=320&langs_count=5&theme=ayu-mirage&hide_border=true&username=pedromcd" height="150" alt="languages graph"/>
+</a>
 
-## 💼 Experiência
+<br/><br/>
 
-| Cargo | Empresa | O que faço / fiz |
-|---|---|---|
-| **Estagiário de Desenvolvimento Full Stack** · set. 2026 – atual · Remoto | Voushify (EUA) | Funcionalidades de uma plataforma SaaS com Python, FastAPI, PostgreSQL, React, TypeScript e Docker; APIs REST, autenticação, controle de acesso e tarefas em segundo plano com Redis/Celery |
-| **Técnico de Suporte em TI** · mar. – ago. 2026 | Vigos Soluções em Telecomunicações | Manutenção de uma solução de **RAG** em produção (base de conhecimento, testes de modelos) e integração de assistentes de IA com o Chatwoot; help desk e suporte de redes |
-| **Treinamento e Avaliação de IA Generativa** · jul. – nov. 2025 · Remoto | Outlier | Revisão e depuração de código gerado por IA e avaliação da correção das respostas dos modelos |
-| **Estagiário → Assistente de Soluções Digitais** · jul. 2024 – mar. 2025 | Paschoalotto | Automação com Python e RPA para extração de dados e processamento de planilhas; acompanhamento de indicadores de campanhas |
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40" width="40" alt="python"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="40" width="40" alt="java"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40" width="40" alt="javascript"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="40" width="40" alt="typescript"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="40" width="40" alt="react"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="40" width="40" alt="nextjs"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="40" width="40" alt="nodejs"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="40" width="40" alt="fastapi"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height="40" width="40" alt="spring"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="40" width="40" alt="html5"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="40" width="40" alt="css3"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="40" width="40" alt="tailwindcss"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="40" width="40" alt="postgresql"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="40" width="40" alt="mongodb"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="40" width="40" alt="mysql"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="40" width="40" alt="docker"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" width="40" alt="git"/>
+<img width="8"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="40" width="40" alt="linux"/>
 
----
+<br/><br/>
 
-## 🚀 Projetos em destaque
+##
 
-| Projeto | O que ele mostra | Stack |
-|---|---|---|
-| **[NutriAI](https://github.com/pedromcd/NutriAI)** | App de nutrição com IA (TCC). Desenvolvi a camada de IA: um proxy em Cloudflare Worker com **fallback Gemini → Groq → OpenRouter**, chaves de API no servidor, validação de JSON e prompts embasados em evidências | React, TypeScript, Firebase, Cloudflare Workers |
-| **[Margin](https://github.com/pedromcd/Margin)** | App de estudos em que a IA rascunha flashcards, mas **todo card precisa citar o trecho exato da fonte**, com validação no servidor e aprovação humana | React, Supabase (RLS), Vercel, OpenAI |
-| **[AI Leads CRM](https://github.com/pedromcd/ai-leads-crm)** | Pipeline de triagem de leads: o n8n envia os leads a um LLM, interpreta o JSON estruturado com fallbacks seguros e salva tudo por uma API com validação | n8n, FastAPI, OpenRouter, SQLite |
-| **[Ponto](https://github.com/pedromcd/Ponto)** | Sistema de controle de ponto com cálculo de horas, correções auditáveis, fechamento mensal, exportação Excel/CSV e CI | FastAPI, SQLite, Jinja2, pytest |
-| **[Only One Is True](https://github.com/pedromcd/only_one_is_true)** | Quiz multiplayer em tempo real (2 a 8 jogadores) com estado controlado pelo servidor e atualizações compare-and-swap | TypeScript, Next.js, Cloudflare Workers, D1 |
+<br/>
 
----
+<a href="mailto:pedromarquesmcd@hotmail.com"><img src="https://img.shields.io/badge/-Email-6366f1?style=for-the-badge&logo=microsoft-outlook&logoColor=white" /></a>
+<a href="https://linkedin.com/in/pedro-domingues-"><img src="https://img.shields.io/badge/-LinkedIn-6366f1?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://pedromcd.github.io"><img src="https://img.shields.io/badge/-Portf%C3%B3lio-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
-## 🛠️ Tecnologias
+<br/><br/>
 
-**Back-end:** Python, FastAPI, Node.js/Express, Go · APIs REST · JWT/OAuth2 · Redis/Celery  
-**Front-end:** React, TypeScript, JavaScript, HTML, CSS, Tailwind  
-**Dados:** PostgreSQL, SQLite, MySQL, Firebase/Firestore, Supabase  
-**IA:** integração com LLMs (Gemini, OpenAI, OpenRouter, Groq), RAG, engenharia de prompts, saídas estruturadas, n8n  
-**DevOps / ferramentas:** Docker, Git/GitHub, GitHub Actions, Cloudflare Workers, Vercel, Postman
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:a78bfa&height=120&section=footer" width="100%"/>
 
----
-
-## 🎓 Formação
-
-**Bacharelado em Ciência da Computação** — UNISAGRADO · conclusão em dezembro de 2026  
-**Técnico em Eletromecânica** — SENAI
-
-## 🌎 Idiomas
-
-Português (nativo) · Inglês (fluente)
-
-## 📫 Contato
-
-[LinkedIn](https://www.linkedin.com/in/pedro-domingues-/) · [Portfólio](https://pedromcd.github.io) · [E-mail](mailto:pedromarquesmcd@hotmail.com)
+</div>
