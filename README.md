@@ -16,7 +16,6 @@ sobre_mim:
   formacao: "Ciência da Computação — UNISAGRADO"
   foco: "Desenvolvimento Full Stack & Inteligência Artificial"
   buscando: "Oportunidades júnior em dev, automação e IA"
-  curiosidade: "Automatizo tudo que consigo — até a busca de emprego 😄"
 ```
 
 ---
